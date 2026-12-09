@@ -1,50 +1,26 @@
+### Hi, I'm Guilherme 👋
+<p align="left"><i>Always striving to improve myself.</i></p>
 
-### Hi there, Schinaman here ;) 👋
-- 🌱 Spring Boot -Java Software Engineer.
--  Always striving to improve myself.
+☕ Java & Kotlin Back-End Engineer<br>
+🌱 Spring Boot<br>
+🧩 Microservices<br>
+☁️ AWS Cloud Practitioner<br>
+🏦 Building banking back-end systems
 
- <br>
- <br>
- 
+<img src="https://skillicons.dev/icons?i=java,kotlin,py,spring,maven,docker,git,aws,kafka,mongodb&theme=dark" />
 
-        
-  <img align="left" alt="Guigo-Java" height="50" width="60"  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
-  <img align="left" alt="Guigo-Spring" margin-top=50px height="55" width="55" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original-wordmark.svg" />
-  <img align="left" alt="Guigo-Aws" margin-bottom=20px height="70" width="70"src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" />
-  <img align="left" alt="Guigo-Kotlin" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" />
-  <img align="left" alt="Guigo-Jira" height="45" width="45" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original-wordmark.svg" />
-  <img align="left" alt="Guigo-Confluence" height="55" width="55" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/confluence/confluence-original-wordmark.svg" />
+![JUnit5](https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-78A641?style=flat-square)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+![REST](https://img.shields.io/badge/REST-2C5364?style=flat-square)
+![Microservices](https://img.shields.io/badge/Microservices-2C5364?style=flat-square)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
+![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white)
 
+<a href="https://www.linkedin.com/in/guilherme-hiraoka-java-software-engineer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:guilherme.hiraoka@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
 
-   <br><br>
-  ##
- 
-  
-  <a href="https://www.linkedin.com/in/guilherme-ferigato-hiraoka-041b0885" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  <a href = "mailto:guilherme.hiraoka@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-
-   
- <!-- ![Snake animation](https://github.com/schinaman/schinaman/blob/output/github-contribution-grid-snake.svg) -->
- 
-</div>
-
-
-
-<!--
-- 👯 I’m looking to collaborate on ...
-- 💬 Ask me about ...
-- 😄 Pronouns: ...
-- 📫 How to reach me: https://www.linkedin.com/in/guilherme-ferigato-hiraoka-041b0885
-- 🤔 I’m looking for help with: self empowerment, soft skills, get rid of my loan shark.
-- ⚡ Fun fact: The Firefox logo isn’t a fox… it’s a red panda!
-#Thema pros boards:
-All inbuilt themes:-
-dark, radical, merko, gruvbox, tokyonight, onedark, cobalt, synthwave, highcontrast, dracula
- 
- 
- <a href="https://discord.com/channels/#7021" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
-<div> 
-  <a href="https://www.youtube.com/channel/UC_-uuuZbY0AAt9CViNzvc-Q" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
- 	<a href="https://www.twitch.tv/rafaballerinii" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" target="_blank"></a>
-  <a href="https://instagram.com/guilhermehiraoka" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
--->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Schinaman/Schinaman/output/github-snake-dark.svg" />
+  <img alt="snake" src="https://raw.githubusercontent.com/Schinaman/Schinaman/output/github-snake.svg" />
+</picture>
